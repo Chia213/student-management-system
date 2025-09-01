@@ -9,8 +9,17 @@ students = [
      "grades": {"Pythonprogrammering 1": 1, "Webbramverk inom python": 5}},
 ]
 
-# This is the main menu when user starts the terminal this pops up
-# Test
+"""
+Student Management System
+
+A terminal-based application for managing student records including
+personal information and grades across multiple courses.
+
+Features:
+- Add, remove, and list students
+- View student details and grades
+- Input validation and error handling
+"""
 
 
 def mainmenu():
