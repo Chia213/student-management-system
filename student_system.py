@@ -23,9 +23,14 @@ Features:
 
 
 def mainmenu():
-    random_con = True
-    # This while loop function keep executing the block of code until random_con is True
-    while random_con:
+    """
+    Display the main menu and handle user navigation.
+    
+    Provides options to list, add, remove students or exit the program.
+    Continues running until user chooses to exit.
+    """
+    running = True
+    while running:
         print("\nWelcome to the greatest student system in the world.")
         print("what would you like to do?")
         print("[q] - Exit")
@@ -39,7 +44,7 @@ def mainmenu():
         # If user chooses q it quits the program
         if choice == "q":
             print("Goodbye, Thank you for using the student system!")
-            random_con = False  # Instead of quiting the program it exist the loop
+            running = False  # Exit the main loop
 
         # Option for showing the list of students and error handles if user doesn't input the valid choices
         elif choice == "0":
