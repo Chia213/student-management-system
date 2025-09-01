@@ -71,10 +71,13 @@ def mainmenu():
         else:
             print("Wrong choice, Try agian")
 
-# Shows the list of students
-
-
 def list_students():
+    """
+    Display all students and allow selection for detailed view.
+    
+    Shows a numbered list of students with their ID and name.
+    User can select a student to view details or go back to main menu.
+    """
     while True:
         print("[q] Go back")  # Display the option to go back
 
@@ -103,7 +106,13 @@ def list_students():
                 print("Wrong choice, please try again")
 
 
-def student_menu(index):  # Function to display student_menu
+def student_menu(index):
+    """
+    Display individual student menu with options to view grades or personal info.
+    
+    Args:
+        index (int): Index of the student in the students list
+    """
     try:  # Error handle
         student = students[index]  # Access the student using the index.
     except:
